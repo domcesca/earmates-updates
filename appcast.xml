@@ -3,10 +3,25 @@
     <channel>
         <title>Earmates</title>
         <item>
+            <title>1.5</title>
+            <pubDate>Thu, 10 Dec 2026 16:57:15 -0800</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v1.5/Earmates-1.5.zip" length="1412839" type="application/octet-stream" sparkle:edSignature="XW4bdKBmHBRZoUdk2E3xFGwqMDcvNVxTGi9C3pnTv5xKQYcKexRsECtO+XveXx79e5fHoHwN/pM78ZWi7wYoDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v1.5/Earmates6-5.delta" sparkle:deltaFrom="5" length="62666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+twt5jIsjVoMiYtMKnXX5sK/ksRKWpKr4FA7zuimmnlU4KEoeij9fua15vkX6Ujuc6uh2aFCXvuSZNcAzthQDA=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v1.5/Earmates6-4.delta" sparkle:deltaFrom="4" length="68282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="79GtN8ER3cfxJzAVcAc8Sl9XoxWXNpnc4F2I3afswvsrTX7woLUFz96/RD9py1wNY1Iv5iT113nN6omi0iH5Cw=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v1.5/Earmates6-3.delta" sparkle:deltaFrom="3" length="74166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J1MHkXQ6ThpYf2a0tm2JV/T6AAIXixLbJhiQr4wKwdPRFmoc0HgVaKn04eaHg0joSLISHJ8MjEDaoOdhxRyYAg=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v1.5/Earmates6-2.delta" sparkle:deltaFrom="2" length="73762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="F3m1/09UKwuwUlkvEymY2QFnVkpR0I+Q3qNTdM6ZXbzsAiThIhmT2fpiMlKIdid16ba7Z111DUarLtv5euikDw=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v1.5/Earmates6-1.delta" sparkle:deltaFrom="1" length="73606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5olD2ynHkxlFugM1yyukZVNk1O2NDfPZMd+TbMzmll05n0ktQH1ttRSdijLmv1lRA1+KBJL+BD0jNg9nP+70DQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.4</title>
             <pubDate>Thu, 10 Dec 2026 01:25:29 -0800</pubDate>
             <sparkle:version>5</sparkle:version>
-            <sparkle:criticalUpdate></sparkle:criticalUpdate>
+            <sparkle:criticalUpdate/>
             <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates-1.4.zip" length="1396744" type="application/octet-stream" sparkle:edSignature="4rG9h8YDd33k01DDYCVhQJfukdut5Gaez1HlNAkl5RZexSG6TXHvdA7pNBZDx+LSd6EkwQlMH3J4RmZfm9KxAA=="/>
@@ -28,18 +43,6 @@
                 <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates4-3.delta" sparkle:deltaFrom="3" length="39538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jU+n/1e2osm8gZnI7QLQagluYrluaja21eo5PutSKLcMy5slJCYHYHZD4KDdT3L8/WiI7WahwLevU4mGVdVYAA=="/>
                 <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates4-2.delta" sparkle:deltaFrom="2" length="41410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Oqiq1i0XWe5Pj1dDpAd3TXzVYkTd+sxl2PBj0jYwOukb7gONK/sB3Bm2PEyXvaINDxrWHgNp4hglfvnQ7R4rBw=="/>
                 <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates4-1.delta" sparkle:deltaFrom="1" length="40854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3ogzdnjLMGvuErrqoxM7YiQBIRUOjrkoOYZ1KEAVTqtuAAJK4wWS3A7bVvn78uL0LxzP4nfRdAyXwXFZxUI4CA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2</title>
-            <pubDate>Thu, 10 Dec 2026 00:23:28 -0800</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates-1.2.zip" length="1391010" type="application/octet-stream" sparkle:edSignature="yxYDcL0x0WwdEQ9/6lBdHlqK2ctGo5VLm2Z7YhTMEJKv6b+W7jqgECC77GzavVtwYKLbp7zt/bzXYflfc8dbBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates3-2.delta" sparkle:deltaFrom="2" length="35198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8Ixq+C+jSeuR3U+5pybykRF8KbqPKlwlDyWsjx3FgAmq5Be+Ipx9oK189qU2sjP7cHR5ddBXXMUGWz6zD36PBg=="/>
-                <enclosure url="https://raw.githubusercontent.com/domcesca/earmates-updates/main/Earmates3-1.delta" sparkle:deltaFrom="1" length="38010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Qzry4LOhTHFXpzyWN5K4Jl9TYl/M9e4+N69sUmDNmbtRhC3iAfS7UBZJWm7d1RST4QeQmCC5ekEphuJE04itCg=="/>
             </sparkle:deltas>
         </item>
     </channel>
