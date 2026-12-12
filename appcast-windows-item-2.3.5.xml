@@ -1,0 +1,8 @@
+    <item>
+      <title>Earmates 2.3.5</title>
+      <pubDate>Sat, 12 Dec 2026 05:46:15 +0000</pubDate>
+      <sparkle:version>2.3.5</sparkle:version>
+      <sparkle:shortVersionString>2.3.5</sparkle:shortVersionString>
+      <description><![CDATA[<p>Week, Month and Year on On Record now all count from the same place, so Week never shows more plays than Month.</p><p>Songs you play on repeat count every time, including ones from your phone.</p><p>A song playing on your Mac and PC at the same time counts once.</p><p>Each computer sends the plays it counted before you had an account once, so Month and Year include your whole history. Nothing is reset.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.5/Earmates-Setup-2.3.5.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="JXc5YOxTgiY0XRCvq9G+G1CeTQICZNBU4Xf6Oqyjc5kzRE2eZB1iaH0MNuMYxlx3uXgzxUIANjJLbnDZPQEuDg==" length="35495425" type="application/octet-stream" />
+    </item>
