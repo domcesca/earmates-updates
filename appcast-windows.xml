@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-                            <item>
+                                <item>
+      <title>Earmates 2.3.6</title>
+      <pubDate>Sat, 12 Dec 2026 06:24:17 +0000</pubDate>
+      <sparkle:version>2.3.6</sparkle:version>
+      <sparkle:shortVersionString>2.3.6</sparkle:shortVersionString>
+      <description><![CDATA[<p>New song change for Record: the record tucks into its sleeve, the old cover falls out the bottom of the widget while the new one drops in from the top, and the record slides back out.</p><p>Turntable is now a studio deck in the song&apos;s colours. The arm lifts, swings off, and lowers onto the new record, then moves inward as the song plays.</p><p>Cassette has a solid shell in the song&apos;s colour and a label with the cover, song and artist. The old tape pops up and the new one drops in.</p><p>Stack drops each new cover onto the pile, and the ones underneath shift back.</p><p>No extra spinning record shows over the album art when a song changes.</p><p>Record and Stack face the right way on either side of your screen.</p><p>CD and Floating are gone from the Album cover menu. If you used one, you&apos;re back on Record.</p><p>The Play label in On Record now lines up with the song you&apos;re pointing at.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.6/Earmates-Setup-2.3.6.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="2XTWNL3C4uhXnWChJMlQ54BiXQj7TVlWNUdVzyY7TNcpxsXvS1yaLm1WDkKt6Wi/ezV9Rpy1z8NqN/wvALPhAQ==" length="35493255" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.3.4</title>
       <pubDate>Sat, 12 Dec 2026 05:28:41 +0000</pubDate>
       <sparkle:version>2.3.4</sparkle:version>
