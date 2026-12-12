@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-        <item>
+            <item>
+      <title>Earmates 2.2.4</title>
+      <pubDate>Sat, 12 Dec 2026 02:08:25 +0000</pubDate>
+      <sparkle:version>2.2.4</sparkle:version>
+      <sparkle:shortVersionString>2.2.4</sparkle:shortVersionString>
+      <description><![CDATA[<p>Bigger on desktop monitors, same share of the screen as on a Mac</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.4/Earmates-Setup-2.2.4.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="ci4wmPLJfI/LqTXQmSGV+PYxNSVZy8REvUFlZbU+kg1VyB0nTm9SRfNsN94Wvlo8K5I6hMn01Mp2ZIfhUrvSBw==" length="31144468" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.2.3</title>
       <pubDate>Sat, 12 Dec 2026 01:35:51 +0000</pubDate>
       <sparkle:version>2.2.3</sparkle:version>
