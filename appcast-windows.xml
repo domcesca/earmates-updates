@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-                    <item>
+                        <item>
+      <title>Earmates 2.3.2</title>
+      <pubDate>Sat, 12 Dec 2026 03:58:05 +0000</pubDate>
+      <sparkle:version>2.3.2</sparkle:version>
+      <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+      <description><![CDATA[<p># Earmates 2.3.2</p><p>- Windows: Check for updates now opens in Earmates&apos; own panel, in the colour of the song that&apos;s playing, with what&apos;s new, a download bar and an Update now button.</p><p>- Windows: the purple Earmates icon, the same as on the Mac, on the app, the Start menu and the installer, which now has Earmates artwork too.</p><p>- Windows: a new Widget size setting (Small, Medium, Large) for big screens.</p><p>- The Update ready pill takes the colour of the song that&apos;s playing.</p><p>- Hover labels stay inside the widget instead of running past its edge.</p><p>- The expanded album cover and avatar fit inside the card.</p><p>- Your profile&apos;s top songs and artists this month now match Top songs and Top artists for this month in Now playing.</p><p>- Windows: songs Spotify says you played on other devices, like your phone, now count towards your profile.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates-Setup-2.3.2.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="iyRwiWOVDuAwu825bHRVI/hH5BKW5oUf3FAEgqp58OxhpD48Ljf6kOpqGWGS2k56nU2wyCZbtuRsaruEs/r+CQ==" length="35475963" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.3.1</title>
       <pubDate>Sat, 12 Dec 2026 03:27:30 +0000</pubDate>
       <sparkle:version>2.3.1</sparkle:version>
