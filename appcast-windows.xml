@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-                        <item>
+                            <item>
+      <title>Earmates 2.3.4</title>
+      <pubDate>Sat, 12 Dec 2026 05:28:41 +0000</pubDate>
+      <sparkle:version>2.3.4</sparkle:version>
+      <sparkle:shortVersionString>2.3.4</sparkle:shortVersionString>
+      <description><![CDATA[<p>The card&apos;s top-left corner now always fits next to the play buttons, at every widget size, in two short lines: who&apos;s listening, or where the song ranks with its play count.</p><p>When there&apos;s nothing to show, the corner shows the Earmates mark in the colour of the song that&apos;s playing, so it&apos;s never blank.</p><p>Friends&apos; pictures in the corner are just their character, with no outline.</p><p>On Record&apos;s Month and Year lists are ranked by how many times you played each song or artist, so #1 always has the most plays. Songs from your Spotify top that Earmates hasn&apos;t counted yet follow underneath.</p><p>Play counts are bigger and easier to read, in the song&apos;s colour.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.4/Earmates-Setup-2.3.4.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="5epEPAKA7K4ZiNhoEoQw9oTpQlCy9lFvtncaoSxPNH7sz8o0Z8mOxbUEVye8i0NqmB/7p7X7KAq2DAP9WbiYAQ==" length="35488999" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.3.2</title>
       <pubDate>Sat, 12 Dec 2026 03:58:05 +0000</pubDate>
       <sparkle:version>2.3.2</sparkle:version>
