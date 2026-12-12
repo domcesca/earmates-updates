@@ -3,6 +3,21 @@
     <channel>
         <title>Earmates</title>
         <item>
+            <title>2.3.2</title>
+            <pubDate>Fri, 11 Dec 2026 20:00:12 -0800</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates-2.3.2.zip" length="1495304" type="application/octet-stream" sparkle:edSignature="uYEBaKRRM2i5bWdMWZfkLXdejeU96k0AeWio5lTn98qE6c3EyA7WVOX1TgreccQK7hF9UIIqPbqrM/lqB0odDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates17-16.delta" sparkle:deltaFrom="16" length="4934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="56RKkuZqvnrbGs0ERY6zh5UP5ISzKzuq+q4pKIvanyr7XORlRJcyS3NMO8BhVydYrCllKjDCymGpAAFKm/eeAA=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates17-15.delta" sparkle:deltaFrom="15" length="5222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="msqsD3wIO25am/LFIflCW+tuuWzkCiPl4msYiQHHCx3OB0re1K4U/hwy418ArB3TWw1+knUUzJ1eR0aA0DSIBA=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates17-14.delta" sparkle:deltaFrom="14" length="24478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dJyjmIqsKeqb5RyA21q+LdaDGip6qzhWRpELz2r31jnQOKnVpg7tlHmEgRoeaM522P+meo5g1sBfLKdVDvFsDA=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates17-13.delta" sparkle:deltaFrom="13" length="24638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TF6L+uFvVQmFfwkVU7s9tiwFf6r0nIIv8rsmALqJPzUR0BB880Tj5y/h1HIyj8DYWj2f5doyaG73wn7r0CsjAw=="/>
+                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.2/Earmates17-12.delta" sparkle:deltaFrom="12" length="60214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uTdM5d3FHqFaOYmVKBAXas6ZD7AIeADvZ/TMuuBsKr6NfDLxZi74YTvI/uiw86V68ujeF3Pe7GabqDwzJ7AcDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.3.1</title>
             <pubDate>Fri, 11 Dec 2026 19:27:05 -0800</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.0/Earmates15-12.delta" sparkle:deltaFrom="12" length="56834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iRNrSjCUIu18lJA+gNOWEPNtiLJCqnkvULaO7spDm/Ce6nUCa1rWrHSwhl9a0zxTTFYqHuRy6PVGiXzPR8IoAw=="/>
                 <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.0/Earmates15-11.delta" sparkle:deltaFrom="11" length="73990" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OxUtbrEjtIzd040z7BmOOv6xQvD+zJW38PWNyeZynzUrUrfgGRfhBH1P2fdgC55x8t9Z8sKT+wlZ2djb1LKIAg=="/>
                 <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.0/Earmates15-10.delta" sparkle:deltaFrom="10" length="73902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jjQhdXwaRBeSKJeDGMJbgcra3cPWcNueMMf3z5cGRa+n4+6GXqF0N3iRNLKh5Mi0HVutgHPejoil/rz2d3KqDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.2.2</title>
-            <pubDate>Thu, 10 Dec 2026 22:28:17 -0800</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.2/Earmates-2.2.2.zip" length="1484590" type="application/octet-stream" sparkle:edSignature="/MCrInu1czxPC/Qer+y4JcSP/aSyArJBHjn6zTbSa4eJx1/3+/6CCP7B8+9tI1lKNro9mTREQEe1RCtgGLxgDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.2/Earmates14-13.delta" sparkle:deltaFrom="13" length="1514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qnyORe1qaP2BnpCUa9d9L4GE0PTjAO2FGxl1mM70a0irAdstD0yCzuGlrFubAshg4H2JhdVHrPaq6Lz0aUa2Cg=="/>
-                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.2/Earmates14-12.delta" sparkle:deltaFrom="12" length="44054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PjgIpggy0OnrOnVJ5BjQs9LmqhNYGo5J1UT4Zf3IYLeGq4F9viJPyCUlcNWehfdOlM4BO9diu+fl2C6EKvgwCw=="/>
-                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.2/Earmates14-11.delta" sparkle:deltaFrom="11" length="62418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AfM8FVkzjpUDDgSsia4uBH0GOjaOkf1qP3qGmRcOlFxmVsosO+3SOoF7y+7lRKATthOEUM1BtexFz/ddMgTYAg=="/>
-                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.2/Earmates14-10.delta" sparkle:deltaFrom="10" length="61978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="d6mgUTKciXUloRwYEXQiVWWbz+ULxAH+MwUpibElIBWdaCo+0TlmyUpRuJFN0x1UBMBOhMWxFYViJlKw8ZgbCA=="/>
-                <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.2/Earmates14-9.delta" sparkle:deltaFrom="9" length="77794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XI8jeE9HA93/Qp/aAjSfSWcMWjVIdjofRcTgGd9Gg0ckzBtH69Tl7CxQQuTzfyohVLskbI95WyRk4xyTHv8ZAA=="/>
             </sparkle:deltas>
         </item>
     </channel>
