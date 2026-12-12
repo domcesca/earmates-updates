@@ -1,8 +1,8 @@
     <item>
       <title>Earmates 2.3.0</title>
-      <pubDate>Sat, 12 Dec 2026 02:42:53 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 02:51:34 +0000</pubDate>
       <sparkle:version>2.3.0</sparkle:version>
       <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
       <description><![CDATA[<p>New friend profile</p>]]></description>
-      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.0/Earmates-Setup-2.3.0.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="TDNtHvT9ruWmf0WqoH7CmNOtnf1AW6+zyAExqTp7vlebfT2qaU9TiYQxJDnHTdUwZDOB7AgzKHFR49ARbbUICg==" length="31166760" type="application/octet-stream" />
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.0/Earmates-Setup-2.3.0.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="iQLzTyvRMEEd2XKeUgpw+v6905+7G6UaBQ4yyLqtLEnULlKDLv2QuFaYTyhbuqZV9Q8aMfZw2MUpWzp3ryyxAg==" length="31141582" type="application/octet-stream" />
     </item>
