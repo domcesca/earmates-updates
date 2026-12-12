@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-                                        <item>
+                                            <item>
+      <title>Earmates 2.4.1</title>
+      <pubDate>Sat, 12 Dec 2026 09:28:10 +0000</pubDate>
+      <sparkle:version>2.4.1</sparkle:version>
+      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+      <description><![CDATA[<p>Records: the record in Now Playing is now a pressing, coloured from the song, with your character on the label. Tap the record and your character spins with it.</p><p>12 pressings to collect, each unlocked by listening: Classic black, Cover colour, Split, Splatter, Swirl, Sunset: Golden Hour, Sunset: Night Drive, Neon, Glitter, Pixel, Galaxy and Holographic, which comes after a year with Earmates.</p><p>Your inventory: tap View your inventory on your profile to see your characters, headphones, charms, backgrounds and records in one place, with how close you are to each one you haven&apos;t unlocked yet. Tap an item to wear it.</p><p>Your character in the corner of the card now reacts to what&apos;s playing: a new song, a skip, a song you like, a friend on the same song, a loud or quiet part, the end of a song, and it falls asleep after an hour with nothing playing.</p><p>Messages from me can now come with a little move from my character.</p><p>The Earmates check is now a tiny pair of gold headphones over the purple check. Hover it to see Creator of Earmates.</p><p>Welcome and Privacy notes are easier to read, and the contact email stands out.</p><p>Also new since 2.3.7 on Windows (from Earmates 2.4):</p><p>A short welcome note from me the first time you open 2.4, with what Earmates keeps in plain words. Nothing is sent until you&apos;ve seen it.</p><p>New Privacy section in Settings: read everything Earmates collects and how long it&apos;s kept, turn sharing and app usage numbers on or off, and turn off messages from me.</p><p>Delete my account in Settings removes your Earmates profile, friends, shares and plays from the server right away.</p><p>Disconnecting Spotify now also clears your Spotify data from Earmates&apos; server.</p><p>Now and then I might pop up on your widget with a hello or update news. Update news has a Get the update button. You can turn these off under Privacy.</p><p>Usernames need at least 3 characters, and a few names are reserved so nobody can pretend to be Earmates.</p><p>A check next to my name marks the Earmates account, so you know a message is really from me.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.4.1/Earmates-Setup-2.4.1.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="yZX4HVk+Bq7zjB7zvp7OjE/hVHxJcuNKAIcyPFoOvkG0I1irSvUyxbxYpn2J7QaiQdGWI9fbYgE8Qh3cLbzZBg==" length="35510088" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.4.0</title>
       <pubDate>Sat, 12 Dec 2026 08:06:49 +0000</pubDate>
       <sparkle:version>2.4.0</sparkle:version>
