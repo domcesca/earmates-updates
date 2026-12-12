@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-            <item>
+                <item>
+      <title>Earmates 2.3.0</title>
+      <pubDate>Sat, 12 Dec 2026 02:51:34 +0000</pubDate>
+      <sparkle:version>2.3.0</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <description><![CDATA[<p>New friend profile</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.0/Earmates-Setup-2.3.0.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="iQLzTyvRMEEd2XKeUgpw+v6905+7G6UaBQ4yyLqtLEnULlKDLv2QuFaYTyhbuqZV9Q8aMfZw2MUpWzp3ryyxAg==" length="31141582" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.2.4</title>
       <pubDate>Sat, 12 Dec 2026 02:08:25 +0000</pubDate>
       <sparkle:version>2.2.4</sparkle:version>
