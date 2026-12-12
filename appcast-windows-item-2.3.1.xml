@@ -1,0 +1,8 @@
+    <item>
+      <title>Earmates 2.3.1</title>
+      <pubDate>Sat, 12 Dec 2026 03:27:30 +0000</pubDate>
+      <sparkle:version>2.3.1</sparkle:version>
+      <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
+      <description><![CDATA[<p>Tidier match ring and reaction labels</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.1/Earmates-Setup-2.3.1.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="FZdRfOlBFWmnDO9P9goFls4adLr7hNdvmQkUW7mK6H1P0Mv8gjgOa9+3Wnwv9vjdPBX4iwFH7sUQGrl8Um+0CQ==" length="31154547" type="application/octet-stream" />
+    </item>
