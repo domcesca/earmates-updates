@@ -1,0 +1,8 @@
+    <item>
+      <title>Earmates 2.3.3</title>
+      <pubDate>Sat, 12 Dec 2026 05:01:21 +0000</pubDate>
+      <sparkle:version>2.3.3</sparkle:version>
+      <sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
+      <description><![CDATA[<p>The card is always Now Playing now. Its top-left corner takes turns, at a calm pace, between where the song ranks for you (like &quot;#2 this month Â· 41 plays&quot;) and which friends are listening. Tap it to open your On Record page or your friends.</p><p>Like and Add to playlist are small buttons at the end of the song bar. Add to playlist shows your playlists and adds the song in one tap. Spotify asks you to press Allow once for this.</p><p>New On Record page, for you and for each friend: your top songs and artists for the week, month and year, with the top 3 on a podium and play counts for every row.</p><p>Month and year play counts now come from every play Earmates has saved, including ones from your other devices.</p><p>Your top lists are saved every 20 minutes, so friends always see them up to date.</p><p>Your invite code now sits next to your name. Tap it to see who joined with it, and copy it from there.</p><p>Profiles are simpler: the Inventory and Invite friends blocks are gone.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.3/Earmates-Setup-2.3.3.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="qc6ocV+f8WyzFyrVKYg7VyBbdTPMU2Rhq7m3+H3mCUUY9pixPHaPHrPoilxZs2bJZvZFN0iaA8+OYUp+pV2yBA==" length="35491408" type="application/octet-stream" />
+    </item>
