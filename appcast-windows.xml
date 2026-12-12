@@ -1,10 +1,18 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+﻿﻿<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Earmates for Windows</title>
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
+        <item>
+      <title>Earmates 2.2.3</title>
+      <pubDate>Sat, 12 Dec 2026 01:35:51 +0000</pubDate>
+      <sparkle:version>2.2.3</sparkle:version>
+      <sparkle:shortVersionString>2.2.3</sparkle:shortVersionString>
+      <description><![CDATA[<p>Rounder text, long titles fit, avatar stays clear, right cover every song</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.2.3/Earmates-Setup-2.2.3.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="xOtQOvyfyBs0DAPrLe9C9H9QbGIxVeEY60EQwAZWNwN3UnAPpu9wU3UiIURSYOR0Fn/U/3Y6PJlEDUIsBZoXDQ==" length="31151486" type="application/octet-stream" />
+    </item>
     <item>
       <title>Earmates 2.2.2</title>
       <pubDate>Fri, 11 Dec 2026 23:57:51 +0000</pubDate>
@@ -15,3 +23,4 @@
     </item>
   </channel>
 </rss>
+
