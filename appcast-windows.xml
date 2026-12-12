@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-                                <item>
+                                    <item>
+      <title>Earmates 2.3.7</title>
+      <pubDate>Sat, 12 Dec 2026 06:39:33 +0000</pubDate>
+      <sparkle:version>2.3.7</sparkle:version>
+      <sparkle:shortVersionString>2.3.7</sparkle:shortVersionString>
+      <description><![CDATA[<p>With the card open on the album art, a song change no longer sends the sound wave across the card, so it doesn&apos;t cross the Record, Turntable, Cassette and Stack animations. The small card keeps the sound wave.</p><p>Fixed the old album cover sometimes staying up after a skip while the song name, lyrics and music had moved on. It happened when the card was opened or closed while the song was changing.</p><p>On Windows, if Windows keeps showing the last song&apos;s picture, Earmates now fetches the right cover from Spotify instead.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.3.7/Earmates-Setup-2.3.7.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="PmoInHQH7YLPg2dCHQ1LjfKGiVc6lj1uAc/LWGnrmUBkUmBceXUUezsuiaVZLKVinjDZz5rcvfS1cJ1j3puODw==" length="35483140" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.3.6</title>
       <pubDate>Sat, 12 Dec 2026 06:24:17 +0000</pubDate>
       <sparkle:version>2.3.6</sparkle:version>
