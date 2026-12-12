@@ -5,7 +5,15 @@
     <link>https://raw.githubusercontent.com/domcesca/earmates-updates/main/appcast-windows.xml</link>
     <description>Updates for Earmates on Windows</description>
     <language>en</language>
-                                    <item>
+                                        <item>
+      <title>Earmates 2.4.0</title>
+      <pubDate>Sat, 12 Dec 2026 08:06:49 +0000</pubDate>
+      <sparkle:version>2.4.0</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <description><![CDATA[<p>A short welcome note from me the first time you open 2.4, with what Earmates keeps in plain words. Nothing is sent until you&apos;ve seen it.</p><p>New Privacy section in Settings: read everything Earmates collects and how long it&apos;s kept, turn sharing and app usage numbers on or off, and turn off messages from me.</p><p>Delete my account in Settings removes your Earmates profile, friends, shares and plays from the server right away.</p><p>Disconnecting Spotify now also clears your Spotify data from Earmates&apos; server.</p><p>Now and then I might pop up on your widget with a hello or update news. Update news has a Get the update button. You can turn these off under Privacy.</p><p>Usernames need at least 3 characters, and a few names are reserved so nobody can pretend to be Earmates.</p><p>A purple check marks the Earmates account, so you know a message is really from me.</p>]]></description>
+      <enclosure url="https://github.com/domcesca/earmates-updates/releases/download/v2.4.0/Earmates-Setup-2.4.0.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-" sparkle:edSignature="rL8ipqpnulynErKHW+meaubiQJmFPWuRj968iiW8ndXievxeRGDr8VQK0+w2iNzCvHXeM8jsZGrQ/1iVOFwAAA==" length="35498779" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Earmates 2.3.7</title>
       <pubDate>Sat, 12 Dec 2026 06:39:33 +0000</pubDate>
       <sparkle:version>2.3.7</sparkle:version>
